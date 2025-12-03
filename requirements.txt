@@ -1,0 +1,17 @@
+# MongoDB Ops Manager Health Check Export Scripts
+# Requirements for Python 3.9+
+
+# Core dependency for opsmanager library
+requests>=2.28.0
+
+# XLSX export (csvs_to_xlsx.py)
+openpyxl>=3.0.0
+
+# The opsmanager package itself (install from local path or git)
+# pip install /path/to/python-mongodb-ops-manager
+# OR
+# pip install git+https://github.com/fsnow/python-mongodb-ops-manager.git
+
+# Standard library modules used (no install needed):
+# - argparse, csv, json, os, re, statistics, subprocess, sys, time
+# - collections, dataclasses, datetime, enum, pathlib, typing, logging
